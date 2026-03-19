@@ -1,0 +1,47 @@
+{
+  "name": "count-json-keys",
+  "displayName": "Count JSON Keys",
+  "description": "Count keys in a JSON document, with selection and filter support",
+  "version": "0.0.1",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "count-json-keys.countAll",
+        "title": "Count JSON Keys"
+      },
+      {
+        "command": "count-json-keys.countSpecific",
+        "title": "Count Specific JSON Keys"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "count-json-keys.countAll",
+          "when": "editorLangId == json || editorLangId == jsonc",
+          "group": "navigation"
+        },
+        {
+          "command": "count-json-keys.countSpecific",
+          "when": "editorLangId == json || editorLangId == jsonc",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node esbuild.js",
+    "watch": "node esbuild.js --watch",
+    "package": "node esbuild.js --minify && vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.0.0"
+  }
+}

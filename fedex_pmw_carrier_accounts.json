@@ -1,0 +1,169 @@
+{
+    "service_levels": [
+        {
+            "name": "Next Day Freight",
+            "token": "fedex_next_day_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Next Day Mid Morning",
+            "token": "fedex_next_day_mid_morning",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx First",
+            "token": "fedex_first",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx Priority Express Freight",
+            "token": "fedex_priority_express_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx Priority Express",
+            "token": "fedex_priority_express",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx Priority",
+            "token": "fedex_priority",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx Priority Freight",
+            "token": "fedex_priority_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx® Economy",
+            "token": "fedex_economy_select",
+            "supports_return_labels": false
+        },
+        {
+            "name": "FedEx® Regional Economy",
+            "token": "fedex_regional_economy",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Ground® Economy",
+            "token": "fedex_ground_economy",
+            "supports_return_labels": true
+        },
+        {
+            "name": "First Overnight® EH",
+            "token": "fedex_first_overnight_extra_hours",
+            "supports_return_labels": false
+        },
+        {
+            "name": "International Economy",
+            "token": "fedex_international_economy",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Europe First",
+            "token": "fedex_europe_first_international_priority",
+            "supports_return_labels": false
+        },
+        {
+            "name": "International First®",
+            "token": "fedex_international_first",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Express Saver®",
+            "token": "fedex_express_saver",
+            "supports_return_labels": true
+        },
+        {
+            "name": "Priority Overnight®",
+            "token": "fedex_priority_overnight",
+            "supports_return_labels": true
+        },
+        {
+            "name": "First Overnight®",
+            "token": "fedex_first_overnight",
+            "supports_return_labels": true
+        },
+        {
+            "name": "Priority Overnight® EH",
+            "token": "fedex_priority_overnight_extra_hours",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Standard Overnight® EH",
+            "token": "fedex_standard_overnight_extra_hours",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Smartpost®",
+            "token": "fedex_smart_post",
+            "supports_return_labels": true
+        },
+        {
+            "name": "International Priority®",
+            "token": "fedex_international_priority",
+            "supports_return_labels": false
+        },
+        {
+            "name": "2Day®",
+            "token": "fedex_2_day",
+            "supports_return_labels": true
+        },
+        {
+            "name": "International Priority® Express",
+            "token": "fedex_international_priority_express",
+            "supports_return_labels": false
+        },
+        {
+            "name": "2Day® A.M.",
+            "token": "fedex_2_day_am",
+            "supports_return_labels": true
+        },
+        {
+            "name": "1 Day Freight",
+            "token": "fedex_one_day_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "International Economy Freight",
+            "token": "fedex_international_economy_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Standard Overnight®",
+            "token": "fedex_standard_overnight",
+            "supports_return_labels": true
+        },
+        {
+            "name": "Home Delivery®",
+            "token": "fedex_home_delivery",
+            "supports_return_labels": true
+        },
+        {
+            "name": "International Connect Plus®",
+            "token": "fedex_international_connect_plus",
+            "supports_return_labels": false
+        },
+        {
+            "name": "Ground",
+            "token": "fedex_ground",
+            "supports_return_labels": true
+        },
+        {
+            "name": "2 Day Freight",
+            "token": "fedex_two_day_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "3 Day Freight",
+            "token": "fedex_three_day_freight",
+            "supports_return_labels": false
+        },
+        {
+            "name": "International Priority Freight",
+            "token": "fedex_international_priority_freight",
+            "supports_return_labels": false
+        }
+    ]
+}
